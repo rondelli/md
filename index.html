@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="None" /><meta name="author" content="Hernán Rondelli" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Mini Guía de Markdown</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Mini Gu\u00eda de Markdown";
+        var mkdocs_page_input_path = "index.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="." class="icon icon-home"> Mini Guía de Markdown
+        </a>
+        <div class="version">
+          v1.0
+        </div><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Mini Guía de Markdown</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#titulos">Títulos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#parrafos">Párrafos</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tipografias">Tipografías</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#listados">Listados</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#codigo_fuente">Código fuente</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ejemplo_de_informe">Ejemplo de informe</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href=".">Mini Guía de Markdown</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Mini Guía de Markdown</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="mini_guia_de_markdown">Mini Guía de Markdown<a class="headerlink" href="#mini_guia_de_markdown" title="Permanent link">&para;</a></h1>
+<p>Este documento es una introducción <em>rápida y furiosa</em> a la sintaxis básica de
+<code>markdown</code>. Para cada elemento de la sintaxis, se presenta primero el <code>input</code>, e
+inmediatamente debajo el <code>output</code> del resultado esperado.</p>
+<hr />
+<h2 id="titulos">Títulos<a class="headerlink" href="#titulos" title="Permanent link">&para;</a></h2>
+<p>Los títulos van antecedidos por una determinada cantidad de signos numeral, al
+comienzo de la línea, dependiendo de la jerarquía del título—sección,
+subsección, etc.</p>
+<pre><code class="language-markdown"># Título del documento
+
+## Sección
+
+### Subsección
+</code></pre>
+<hr />
+<h2 id="parrafos">Párrafos<a class="headerlink" href="#parrafos" title="Permanent link">&para;</a></h2>
+<pre><code class="language-markdown">Los párrafos están compuestos de líneas consecutivas y se separan con una línea
+en blanco.
+
+Los &quot;enters&quot;
+no afectan
+como se ven
+los párrafos.
+</code></pre>
+<div class="admonition note">
+<p class="admonition-title">Resultado</p>
+<p>Los párrafos están compuestos de líneas consecutivas y se separan con una
+línea en blanco.</p>
+<p>Los "enters"
+no afectan
+como se ven
+los párrafos.</p>
+</div>
+<hr />
+<h2 id="tipografias">Tipografías<a class="headerlink" href="#tipografias" title="Permanent link">&para;</a></h2>
+<p>El tipo de letra <strong>bold</strong> ó <strong>negrita</strong> se debe usar lo menos posible, sólo para
+enfatizar palabras muy importantes. Para enfatizar se recomienda el tipo de
+letra <em>itálica</em> porque es menos disruptiva en el texto.</p>
+<p>El tipo de letra <code>mono</code> se usa para el código, para nombres de variables, de
+funciones ó métodos, para nombres de archivos y directorios, para nombres de
+programas, etc.</p>
+<pre><code class="language-markdown">normal, **negrita**, _itálica_, `mono`
+</code></pre>
+<div class="admonition note">
+<p class="admonition-title">Resultado</p>
+<p>normal, <strong>negrita</strong>, <em>itálica</em>, <code>mono</code></p>
+</div>
+<hr />
+<h2 id="listados">Listados<a class="headerlink" href="#listados" title="Permanent link">&para;</a></h2>
+<p><strong>Items:</strong></p>
+<pre><code class="language-markdown">Caramel Macchiato:
+
+  - Leche
+  - Espuma de leche
+  - Caramelo
+  - Café espresso
+</code></pre>
+<div class="admonition note">
+<p class="admonition-title">Resultado</p>
+<p>Caramel Macchiato:</p>
+<ul>
+<li>Leche</li>
+<li>Espuma de leche</li>
+<li>Caramelo</li>
+<li>Café espresso</li>
+</ul>
+</div>
+<p><strong>Listas numeradas:</strong></p>
+<pre><code class="language-markdown">Tortilla:
+
+1. Huevos
+2. Cebollas
+3. Papas
+</code></pre>
+<div class="admonition note">
+<p class="admonition-title">Resultado</p>
+<p>Tortilla:</p>
+<ol>
+<li>Huevos</li>
+<li>Cebollas</li>
+<li>Papas</li>
+</ol>
+</div>
+<p><strong>Definiciones:</strong></p>
+<pre><code class="language-markdown">**Tortilla**  
+Se prepara con huevos, cebolla y papas.
+
+**Caramel Macchiato**  
+Leche al vapor “manchada” con espresso y vainilla, cubierta con caramelo.
+</code></pre>
+<div class="admonition note">
+<p class="admonition-title">Resultado</p>
+<p><strong>Tortilla</strong><br />
+Se prepara con huevos, cebolla y papas.</p>
+<p><strong>Caramel Macchiato</strong><br />
+Leche al vapor “manchada” con espresso y vainilla, cubierta con caramelo.</p>
+</div>
+<hr />
+<h2 id="codigo_fuente">Código fuente<a class="headerlink" href="#codigo_fuente" title="Permanent link">&para;</a></h2>
+<p><strong>Input:</strong></p>
+<pre><code class="language-markdown"> ```c
+ #include &lt;stdio.h&gt;
+
+ int main() {
+    printf(&quot;Hello, world!\n&quot;);
+    return 0;
+ }
+ ```
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+int main() {
+    printf(&quot;Hello, world!\n&quot;);
+    return 0;
+}
+</code></pre>
+<p><strong>Input:</strong></p>
+<pre><code class="language-markdown"> ```python
+ #!/usr/bin/env python3
+
+ print(&quot;Hello, world!&quot;)
+ ```
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code class="language-python">#!/usr/bin/env python3
+
+print(&quot;Hello, world!&quot;)
+</code></pre>
+<p><strong>Input:</strong></p>
+<pre><code class="language-markdown"> ```java
+ public class Hello {
+     public static void main(String[] args) {
+         System.out.println(&quot;Hello, world!&quot;);
+     }
+ }
+ ```
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code class="language-java">public class Hello {
+
+    public static void main(String[] args) {
+        System.out.println(&quot;Hello, world!&quot;);
+    }
+
+}
+</code></pre>
+<hr />
+<h2 id="ejemplo_de_informe">Ejemplo de informe<a class="headerlink" href="#ejemplo_de_informe" title="Permanent link">&para;</a></h2>
+<pre><code class="language-markdown"># Introducción a la Programación: Trabajo Práctico 1
+
+Cristina Fernández de Kirchner &lt;cfk@gmail.com&gt;; Nestor Kirchner &lt;nestor@gmail.com&gt;
+
+Docentes Eva Perón y Juan Perón (COM-08)
+
+El texto debe ser breve, conciso, simple, y directo. Se debe incluir sólo lo
+relevante que ayude a entender el trabajo práctico.
+
+Se recomiendan oraciones y párrafos cortos.
+
+Por último, no olvidar utilizar signos de puntuación y checkear la ortografía.
+
+## Introducción
+
+Descripción del trabajo práctico. Aquí se puede copiar textual el [ó parte del]
+enunciado del trabajo práctico de considerarse necesario.
+
+## Descripción
+
+En esta sección pueden incluirse las dificultades que tuvieron, las soluciones
+encontradas, las decisiones que se fueron tomando a lo largo del trabajo
+práctico, y las cuestiones de diseño que consideren importantes.
+
+También, se puede incluir una descripción general del programa—cómo funciona.
+
+## Implementación
+
+En esta sección se incluye el código fuente correctamente formateado—y
+comentado, si corresponde.
+
+Además, por cada fragmento de código relevante—i.e. función, método,
+procedimiento—se debe dar una breve descripción, decir qué hace, y especificar
+los parámetros que toma la función/método/procedimiento, junto con los valores
+que devuelve ó modifica.
+
+_No debería incluirse el código de librerías/frameworks que se utilicen—a no ser
+que sea absolutamente necesario._
+
+## Conclusiones
+
+Aquí van algunas reflexiones acerca del proceso de desarrollo del trabajo
+realizado, y de los resultados obtenidos.
+
+También se puede incluir una conclusión final de producto terminado.
+
+Pueden incluirse lecciones aprendidas durante el desarrollo del trabajo.
+</code></pre>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+      <p>Copyright © 2024-2025 Hernán Rondelli. All rights reserved.</p>
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2025-08-06 04:11:33.043818+00:00
+-->
